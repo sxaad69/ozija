@@ -1,2 +1,2 @@
-# ozija
-Ozija - not a restaurant, something bigger is cooking
+# Ozija teaser
+Separate static teaser for ozija.com. Not connected to the Screening repo/product.
